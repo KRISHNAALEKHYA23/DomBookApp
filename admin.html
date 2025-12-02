@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Book Management App - Admin</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+<a class="logo" href="index.html">DomBookApp</a>
+<nav>
+<a class="nav-link" href="index.html">Home</a>
+</nav>
+</header>
+
+
+<main class="container">
+<section class="form-section card">
+<h2>Add Book</h2>
+<form id="bookForm">
+<div class="form-row">
+<label>Title</label>
+<input id="title" required />
+</div>
+<div class="form-row">
+<label>Author</label>
+<input id="author" required />
+</div>
+<div class="form-row">
+<label>Category</label>
+<select id="category">
+<option value="Fiction">Fiction</option>
+<option value="Comedy">Comedy</option>
+<option value="Technical">Technical</option>
+</select>
+</div>
+<div class="form-actions">
+<button type="submit" class="btn">Add Book</button>
+<button type="button" id="clearBtn" class="btn ghost">Clear All</button>
+</div>
+</form>
+
+
+<div class="controls">
+<div class="control-item">
+<label>Sort</label>
+<button id="sortAZ" class="btn small">Sort A → Z</button>
+<button id="sortZA" class="btn small">Sort Z → A</button>
+</div>
+
+
+<div class="control-item">
+<label>Filter</label>
+<select id="filter">
+<option value="All">All</option>
+<option value="Fiction">Fiction</option>
+<option value="Comedy">Comedy</option>
+<option value="Technical">Technical</option>
+</select>
+</div>
+</div>
+</html>
